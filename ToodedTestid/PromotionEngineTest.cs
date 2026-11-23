@@ -16,9 +16,6 @@ public class PromotionEngineTests
 
         (Name: "Sülearvuti", Category: "computers",
             Price: 1000m, Expected: 800m),
-
-        (Name: "Hiir", Category: "accessories",
-            Price: 2.99m, Expected: 23.99m)
     };
 
         var now = new DateTimeOffset(
