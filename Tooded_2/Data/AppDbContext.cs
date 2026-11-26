@@ -9,8 +9,15 @@ public class AppDbContext : DbContext
     public DbSet<Muuk> Muugitabel { get; set; }
     public DbSet<ShopSetting> ShopSettings { get; set; }
 
+    
+
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
+
+        // Kui andmebaas on juba määratud, kasutame olemasolevat seadistust
+        if (optionsBuilder.IsConfigured)
+            return;
+
         optionsBuilder.UseSqlServer(@"Server=(localdb)\MSSQLLocalDB;Database=Tooded_2;Trusted_Connection=True;Encrypt=False");
     }
 
@@ -19,5 +26,14 @@ public class AppDbContext : DbContext
         modelBuilder.Entity<Kategooria>().ToTable("Kategooriatabel");
         modelBuilder.Entity<Toode>().ToTable("Toodetabel");
         modelBuilder.Entity<Kasutaja>().ToTable("Kasutajatabel");
+    }
+
+    public AppDbContext(DbContextOptions<AppDbContext> options)
+    : base(options)
+    {
+
+    }
+    public AppDbContext()
+    {
     }
 }

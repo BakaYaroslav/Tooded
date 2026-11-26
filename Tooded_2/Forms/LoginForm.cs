@@ -7,7 +7,6 @@ public partial class LoginForm : LocalizedForm
     public LoginForm()
     {
         InitializeComponent();
-        // Отдельная строка сверху оставляет место для любого языка.
         foreach (Control control in Controls)
             control.Top += 40;
         ClientSize = new Size(400, ClientSize.Height + 40);
@@ -40,9 +39,15 @@ public partial class LoginForm : LocalizedForm
         }
 
         using var db = new AppDbContext();
-        var kasutaja = db.Kasutajatabel.FirstOrDefault(k => k.Kasutajanimi == nimi);
-        // Sama veateade mõlemal juhul, et ei paljastaks, kas kasutaja on olemas
-        if (kasutaja == null || !Parool.Kontrolli(paroolEntry.Text, kasutaja.ParoolHash))
+
+        // Kontrollime sisselogimist teenuse kaudu
+        var kasutaja = new KasutajaTeenus(db)
+            .LogiSisse(nimi, paroolEntry.Text);
+
+        if (kasutaja == null)
+
+            // Sama veateade mõlemal juhul, et ei paljastaks, kas kasutaja on olemas
+            if (kasutaja == null || !Parool.Kontrolli(paroolEntry.Text, kasutaja.ParoolHash))
         {
             MessageBox.Show(UiText.Get("IncorrectUsernameOrPassword"));
             paroolEntry.Clear();
