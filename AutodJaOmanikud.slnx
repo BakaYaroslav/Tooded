@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AutodJaOmanikud/AutodJaOmanikud.csproj" />
+  <Project Path="AutodJaOmanikud.Storage/AutodJaOmanikud.Data.csproj" />
+</Solution>
