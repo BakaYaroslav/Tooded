@@ -1,0 +1,34 @@
+PASS Adding the same product merges quantities and keeps decimal totals
+PASS Quantities cannot exceed stock, be negative or be added as zero
+PASS Editing, removing and clearing recalculate the cart
+PASS Empty checkout and invalid prices are rejected
+PASS Checkout uses current stock and is atomic for all products
+PASS Stale price, missing product and duplicate lines are rejected
+PASS Successful checkout updates stock and retains the immutable receipt after cart clears
+PASS Concurrent checkouts cannot oversell the last item
+PASS Rejected checkout preserves the cart and does not produce a sale
+PASS Tech catalog contains only real brands in the three supported categories
+PASS RTX filters select the documented ASUS laptop SKU
+PASS Facet values use OR within a facet and AND across facets, with price and stock
+PASS Promotions honor start/end boundaries, category and products without stacking
+PASS Discounts do not compound on refresh and validation rejects expired-price carts
+PASS Configuration roundtrip preserves admin translations, visibility, source keys and promotions
+PASS Unknown API specifications remain unknown instead of inventing a GPU or memory size
+PASS RESX selects Estonian, English and Russian without changing cart, product keys or filters
+PASS Every neutral resource has English/Russian entries and matching formatting placeholders
+PASS Order documents retain their checkout language after the UI culture changes
+PASS Russian email retains its checkout language and escapes customer data
+PASS Invalid promotion dates, discounts and missing Estonian titles cannot be published
+PASS All real catalog models have a bundled PNG photograph and a traceable source
+PASS A reused source ID cannot turn a backpack into a phone
+PASS Saved catalog repair archives invented models and mismatched source rows without deleting history
+PASS Promotion targeting rejects a phone in accessories and excludes hidden and retired products
+PASS Deleting a product removes its metadata but keeps import suppression after reload and repair
+PASS Deleting the last selected promotion target disables its discount instead of applying it to all products
+PASS Deleting a legacy row without catalog metadata is supported and leaves unrelated products intact
+PASS One-click demo payment validates email, commits stock once and sends one confirmation
+PASS Mail failure does not undo or repeat payment and retry reuses the same order
+PASS Invalid email and failed stock validation preserve the basket and send no email
+PASS Repeated pay clicks while a mail is pending cannot create a second order
+PASS Order email gives a two-week calendar delivery date, order reference and escaped item names
+33 checks passed.

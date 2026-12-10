@@ -1,0 +1,313 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="d4585412-573b-423e-afd9-707b9694bb1d" name="@05af7fd5d74b 2026-12-10 07:27:55" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-10T07:27:55.6803691+00:00" queuing="2026-12-10T07:27:55.6803692+00:00" start="2026-12-10T07:27:54.8721938+00:00" finish="2026-12-10T07:27:56.9802667+00:00" />
+  <TestSettings name="default" id="f35aeeb4-e0d9-4750-9404-b8ff8f4d234a">
+    <Deployment runDeploymentRoot="_05af7fd5d74b_2026-12-10_07_27_55" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="a479e246-fa59-427e-83ed-17718c527aa2" testId="b2326a22-c6c5-0170-8325-9718f8c77bb7" testName="ToodedTestid.OstukorvTests.Total_KaksErinevatToodet_LiidabSummad" computerName="05af7fd5d74b" duration="00:00:00.0009420" startTime="2026-12-10T07:27:55.5920311+00:00" endTime="2026-12-10T07:27:55.5920846+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a479e246-fa59-427e-83ed-17718c527aa2" />
+    <UnitTestResult executionId="eb1899b6-f924-4b30-9a26-e7b2f2218080" testId="688ab2e6-4e38-36c9-c713-3d4346fa0528" testName="ToodedTestid.KasutajaTeenusTests.LogiSisse_TuhikudNimeUmber_TagastabKasutaja" computerName="05af7fd5d74b" duration="00:00:00.0429845" startTime="2026-12-10T07:27:56.8729522+00:00" endTime="2026-12-10T07:27:56.9154629+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eb1899b6-f924-4b30-9a26-e7b2f2218080" />
+    <UnitTestResult executionId="496ad8c0-57ed-4b8f-b0d0-feae1797286a" testId="81dc5653-e5e4-1291-5ac9-42134cf4c04f" testName="ToodedTestid.ParoolTests.Hashi_SamaParool_AnnabErinevadRasid" computerName="05af7fd5d74b" duration="00:00:00.0457711" startTime="2026-12-10T07:27:55.6574178+00:00" endTime="2026-12-10T07:27:55.7030572+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="496ad8c0-57ed-4b8f-b0d0-feae1797286a" />
+    <UnitTestResult executionId="85090c37-6769-43bd-b61e-8586af46d64d" testId="5b37ee4c-6699-12af-555e-c91094802df9" testName="ToodedTestid.AndmebaasiTests.Include_Kategooria_LaebSeotudTooted" computerName="05af7fd5d74b" duration="00:00:00.1002707" startTime="2026-12-10T07:27:56.7854029+00:00" endTime="2026-12-10T07:27:56.8828782+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="85090c37-6769-43bd-b61e-8586af46d64d" />
+    <UnitTestResult executionId="ea208e5b-c3a3-447f-a351-613ddc08f1ed" testId="70881fdb-e532-faee-905a-bc825283aeef" testName="ToodedTestid.CheckoutFlowTests.RetryEmailAsync_ParastSaatmisViga_EiKordaOstu" computerName="05af7fd5d74b" duration="00:00:00.0249069" startTime="2026-12-10T07:27:56.7678935+00:00" endTime="2026-12-10T07:27:56.7947256+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ea208e5b-c3a3-447f-a351-613ddc08f1ed" />
+    <UnitTestResult executionId="10e1b920-0ab2-4660-bed7-29577e1a00ff" testId="b842e998-c41d-1458-fab5-56ea433ffdcd" testName="ToodedTestid.OstukorvTests.Total_UksRida_KorrutabHinnaKogusega" computerName="05af7fd5d74b" duration="00:00:00.0001420" startTime="2026-12-10T07:27:55.5927183+00:00" endTime="2026-12-10T07:27:55.5927778+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="10e1b920-0ab2-4660-bed7-29577e1a00ff" />
+    <UnitTestResult executionId="20083a2e-f766-4548-98d3-157e2b64dc45" testId="45c53cb0-20e6-b659-4aef-b7939716144e" testName="ToodedTestid.OstukorvTests.Add_SamaToodeKaksKorda_LiidabKogused" computerName="05af7fd5d74b" duration="00:00:00.0098575" startTime="2026-12-10T07:27:55.5902743+00:00" endTime="2026-12-10T07:27:55.5906978+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="20083a2e-f766-4548-98d3-157e2b64dc45" />
+    <UnitTestResult executionId="a739e69f-4725-453c-a667-c93333d6f2ce" testId="49145469-afbb-e8cf-3194-915799135239" testName="ToodedTestid.CatalogFilterTests.Apply_VordneSoodustus_ValibVaiksemaPositsiooni" computerName="05af7fd5d74b" duration="00:00:00.0032407" startTime="2026-12-10T07:27:55.5931842+00:00" endTime="2026-12-10T07:27:55.5933591+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a739e69f-4725-453c-a667-c93333d6f2ce" />
+    <UnitTestResult executionId="6869b158-528d-4af8-9330-28522c2be36e" testId="aeb4114c-58a4-da98-bc8f-9b880ad36e57" testName="ToodedTestid.PromotionTests.Validate_LubatudProtsent_EiViskaErindit(protsent: 0)" computerName="05af7fd5d74b" duration="00:00:00.0008407" startTime="2026-12-10T07:27:56.5124217+00:00" endTime="2026-12-10T07:27:56.5129312+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6869b158-528d-4af8-9330-28522c2be36e" />
+    <UnitTestResult executionId="4f3e47de-ab24-4803-a6dd-b5a0e6f8474b" testId="fcf9669d-f232-afa4-b87c-cbf632726401" testName="ToodedTestid.CatalogFilterTests.Matches_ValitudRtx4070_EiKaasaRtx4070Ti" computerName="05af7fd5d74b" duration="00:00:00.0009882" startTime="2026-12-10T07:27:55.6420674+00:00" endTime="2026-12-10T07:27:55.6421287+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4f3e47de-ab24-4803-a6dd-b5a0e6f8474b" />
+    <UnitTestResult executionId="167bfa7a-0ab4-4b82-ba49-effc94361849" testId="47085caf-a8a1-856a-5e11-62434a89931e" testName="ToodedTestid.CatalogFilterTests.Apply_MituKampaaniat_ValibSuurimaSoodustuse" computerName="05af7fd5d74b" duration="00:00:00.0004076" startTime="2026-12-10T07:27:55.6409973+00:00" endTime="2026-12-10T07:27:55.6410765+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="167bfa7a-0ab4-4b82-ba49-effc94361849" />
+    <UnitTestResult executionId="69c8f7c4-5cd3-42ea-8883-a83f0f1b769a" testId="66c8f0ce-f854-bb31-c7f0-0ca0c06a4e99" testName="ToodedTestid.ParoolTests.Kontrolli_ValeParool_TagastabFalse" computerName="05af7fd5d74b" duration="00:00:00.0411848" startTime="2026-12-10T07:27:55.6425752+00:00" endTime="2026-12-10T07:27:55.6426370+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="69c8f7c4-5cd3-42ea-8883-a83f0f1b769a" />
+    <UnitTestResult executionId="3872bd52-37e1-49d9-8630-fc42b8ce028e" testId="e90e0220-0c74-8f95-a762-197602c99a0d" testName="ToodedTestid.CatalogFilterTests.Matches_Hinnavahemik_KontrollibPiire" computerName="05af7fd5d74b" duration="00:00:00.0025645" startTime="2026-12-10T07:27:55.6415390+00:00" endTime="2026-12-10T07:27:55.6418861+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3872bd52-37e1-49d9-8630-fc42b8ce028e" />
+    <UnitTestResult executionId="88d40d4d-602f-47af-8e73-7519fd923d5e" testId="39a261b5-8642-df5e-790a-35c123b3a0bf" testName="ToodedTestid.PromotionTests.Validate_LubatudProtsent_EiViskaErindit(protsent: 20)" computerName="05af7fd5d74b" duration="00:00:00.0002916" startTime="2026-12-10T07:27:56.5132014+00:00" endTime="2026-12-10T07:27:56.5133822+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="88d40d4d-602f-47af-8e73-7519fd923d5e" />
+    <UnitTestResult executionId="e114e8d8-92de-489f-bbf4-901204bcb79f" testId="cb84cf15-da3e-d2a8-87a2-87a1fa1999bb" testName="ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(salvestatud: &quot;%%%:AQID&quot;)" computerName="05af7fd5d74b" duration="00:00:00.0029714" startTime="2026-12-10T07:27:55.5373186+00:00" endTime="2026-12-10T07:27:55.5586002+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e114e8d8-92de-489f-bbf4-901204bcb79f">
+      <Output>
+        <ErrorInfo>
+          <Message>System.FormatException : The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.</Message>
+          <StackTrace>   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at Tooded_2.Parool.Kontrolli(String parool, String salvestatud) in /workspace/shoping67-testing-2026-12-10/Tooded_2/Services/Parool.cs:line 21
+   at ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(String salvestatud) in /workspace/shoping67-testing-2026-12-10/ToodedTestid/RegressiooniTests.cs:line 13
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b7d6388f-d55b-4cdc-98c8-0792c77df16a" testId="2a0eff9d-527c-7057-2844-b65dc4c32d56" testName="ToodedTestid.KasutajaTeenusTests.LogiSisse_OigedAndmed_TagastabKasutaja" computerName="05af7fd5d74b" duration="00:00:00.0668003" startTime="2026-12-10T07:27:56.8056664+00:00" endTime="2026-12-10T07:27:56.8723856+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b7d6388f-d55b-4cdc-98c8-0792c77df16a" />
+    <UnitTestResult executionId="569e45b4-07fa-46bf-a147-72a31759594d" testId="7dba0ece-73fe-c68a-9bc8-34ec6aa79c0f" testName="ToodedTestid.CheckoutFlowTests.PayAsync_ValeEmail_EiSaadaKirja(email: &quot;ostja@&quot;)" computerName="05af7fd5d74b" duration="00:00:00.0005789" startTime="2026-12-10T07:27:56.8007583+00:00" endTime="2026-12-10T07:27:56.8008243+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="569e45b4-07fa-46bf-a147-72a31759594d" />
+    <UnitTestResult executionId="2f713701-48f3-4cd9-b74f-a3a22b5c8c98" testId="b6151f54-7de8-ce30-c257-053c11584861" testName="ToodedTestid.PromotionTests.Validate_ValeProtsent_ViskabErindi(protsent: 91)" computerName="05af7fd5d74b" duration="00:00:00.0000250" startTime="2026-12-10T07:27:56.5120618+00:00" endTime="2026-12-10T07:27:56.5121191+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2f713701-48f3-4cd9-b74f-a3a22b5c8c98" />
+    <UnitTestResult executionId="48a88fc6-9705-4984-84bb-1e4a1053e9b6" testId="19565e8d-814c-827d-7a43-ec1e29465658" testName="ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(salvestatud: &quot;vigane:räsi&quot;)" computerName="05af7fd5d74b" duration="00:00:00.0001847" startTime="2026-12-10T07:27:55.5850813+00:00" endTime="2026-12-10T07:27:55.5851794+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="48a88fc6-9705-4984-84bb-1e4a1053e9b6">
+      <Output>
+        <ErrorInfo>
+          <Message>System.FormatException : The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.</Message>
+          <StackTrace>   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at Tooded_2.Parool.Kontrolli(String parool, String salvestatud) in /workspace/shoping67-testing-2026-12-10/Tooded_2/Services/Parool.cs:line 21
+   at ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(String salvestatud) in /workspace/shoping67-testing-2026-12-10/ToodedTestid/RegressiooniTests.cs:line 13
+   at InvokeStub_ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="4d221ed3-8f16-415d-b574-9bfcb36987b2" testId="a6af82e0-8673-3307-b154-e957656ff64b" testName="ToodedTestid.KasutajaTeenusTests.LogiSisse_ValeParool_TagastabNull" computerName="05af7fd5d74b" duration="00:00:00.9311865" startTime="2026-12-10T07:27:55.7439715+00:00" endTime="2026-12-10T07:27:56.6751769+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4d221ed3-8f16-415d-b574-9bfcb36987b2" />
+    <UnitTestResult executionId="3dbd5b85-662d-4894-9c52-a10493926811" testId="912b1479-9d90-76f3-beaf-0c36c01d1475" testName="ToodedTestid.HinnaRegressiooniTests.Save_SuurLubatudHind_SailitabSendid" computerName="05af7fd5d74b" duration="00:00:01.0345728" startTime="2026-12-10T07:27:55.7459834+00:00" endTime="2026-12-10T07:27:56.7854497+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3dbd5b85-662d-4894-9c52-a10493926811">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ
+Expected: 999999.99
+Actual:   1000000</Message>
+          <StackTrace>   at ToodedTestid.HinnaRegressiooniTests.Save_SuurLubatudHind_SailitabSendid() in /workspace/shoping67-testing-2026-12-10/ToodedTestid/RegressiooniTests.cs:line 27
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e28e751b-a0a6-4675-b530-58d3ab7402ad" testId="75cabfef-0ef2-152f-96d0-5e97a445c50a" testName="ToodedTestid.OstukorvTests.Add_UusToode_LisabReaOigeKogusega" computerName="05af7fd5d74b" duration="00:00:00.0001689" startTime="2026-12-10T07:27:55.5922919+00:00" endTime="2026-12-10T07:27:55.5924012+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e28e751b-a0a6-4675-b530-58d3ab7402ad" />
+    <UnitTestResult executionId="af562af4-83ec-4f99-9e75-77c8e04c16f0" testId="ead36b72-decf-a7bd-da73-1691bc0a0606" testName="ToodedTestid.ParoolTests.Hashi_Parool_EiSalvestaAvateksti" computerName="05af7fd5d74b" duration="00:00:00.0288663" startTime="2026-12-10T07:27:55.6427740+00:00" endTime="2026-12-10T07:27:55.6571724+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="af562af4-83ec-4f99-9e75-77c8e04c16f0" />
+    <UnitTestResult executionId="d03644cc-78db-4c6d-b4b0-4cd134173afd" testId="48821d36-6165-44a8-493d-732f22f45f56" testName="ToodedTestid.ParoolTests.Kontrolli_OigeParool_TagastabTrue" computerName="05af7fd5d74b" duration="00:00:00.0364871" startTime="2026-12-10T07:27:55.7032625+00:00" endTime="2026-12-10T07:27:55.7397024+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d03644cc-78db-4c6d-b4b0-4cd134173afd" />
+    <UnitTestResult executionId="e08d0a0d-b821-4286-bdb2-6debf5fed1c1" testId="d40914a9-6cc4-7aae-50af-ced70c491efe" testName="ToodedTestid.CheckoutFlowTests.PayAsync_ValeEmail_EiSaadaKirja(email: &quot;&quot;)" computerName="05af7fd5d74b" duration="00:00:00.0008426" startTime="2026-12-10T07:27:56.7984756+00:00" endTime="2026-12-10T07:27:56.7994130+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e08d0a0d-b821-4286-bdb2-6debf5fed1c1" />
+    <UnitTestResult executionId="b8fd33ba-09d9-4110-b2fc-a1fb21d42685" testId="fb3b8288-4ff5-0c49-a0b9-a47deaf54c03" testName="ToodedTestid.AndmebaasiTests.SaveChanges_OlematuKategooria_ViskabErindi" computerName="05af7fd5d74b" duration="00:00:00.1341321" startTime="2026-12-10T07:27:56.6534824+00:00" endTime="2026-12-10T07:27:56.7850392+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b8fd33ba-09d9-4110-b2fc-a1fb21d42685" />
+    <UnitTestResult executionId="aabd3b59-7719-4d16-9ffe-f94c9c72f953" testId="846b7a5a-e701-9d31-bec9-08c889f3848c" testName="ToodedTestid.CatalogFilterTests.Matches_LaostOtsasToode_SoltubLaoseisuFiltrist" computerName="05af7fd5d74b" duration="00:00:00.0006262" startTime="2026-12-10T07:27:55.6422659+00:00" endTime="2026-12-10T07:27:55.6423181+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aabd3b59-7719-4d16-9ffe-f94c9c72f953" />
+    <UnitTestResult executionId="83e3e89a-2e5b-4a2a-89d4-2a4ac4104f2b" testId="4ce364ca-3a27-470e-bb6d-f86c9d1dceb3" testName="ToodedTestid.OstukorvTests.Clear_TaidetudKorv_EemaldabKoikTooted" computerName="05af7fd5d74b" duration="00:00:00.0053568" startTime="2026-12-10T07:27:55.5917799+00:00" endTime="2026-12-10T07:27:55.5918471+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="83e3e89a-2e5b-4a2a-89d4-2a4ac4104f2b" />
+    <UnitTestResult executionId="4f629f4b-56c0-4fe9-baeb-8a00610916f2" testId="d75e2c17-d7e8-0073-d386-a3d6293a2548" testName="ToodedTestid.KasutajaTeenusTests.LogiSisse_TundmatuKasutaja_TagastabNull" computerName="05af7fd5d74b" duration="00:00:00.1300918" startTime="2026-12-10T07:27:56.6754545+00:00" endTime="2026-12-10T07:27:56.8054065+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4f629f4b-56c0-4fe9-baeb-8a00610916f2" />
+    <UnitTestResult executionId="986ed8b4-52c3-4987-a7e5-568b340d98d6" testId="4357b4a4-8a79-ffd1-8101-8706ed82378d" testName="ToodedTestid.PromotionTests.Validate_ValeProtsent_ViskabErindi(protsent: 100)" computerName="05af7fd5d74b" duration="00:00:00.0002822" startTime="2026-12-10T07:27:56.5116415+00:00" endTime="2026-12-10T07:27:56.5118907+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="986ed8b4-52c3-4987-a7e5-568b340d98d6" />
+    <UnitTestResult executionId="8ea9e20b-b9e5-4279-94a0-6022007a4eb5" testId="ee3c598d-88e2-c76b-406d-910b6b3ac54d" testName="ToodedTestid.PromotionTests.Validate_LubatudProtsent_EiViskaErindit(protsent: 90)" computerName="05af7fd5d74b" duration="00:00:00.0000159" startTime="2026-12-10T07:27:56.5135816+00:00" endTime="2026-12-10T07:27:56.5136638+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8ea9e20b-b9e5-4279-94a0-6022007a4eb5" />
+    <UnitTestResult executionId="2bdd9b45-815e-40c6-9546-de85f25f48f7" testId="546a320f-9fb0-91b6-433b-77976765eeb7" testName="ToodedTestid.PromotionTests.Validate_ValeProtsent_ViskabErindi(protsent: -1)" computerName="05af7fd5d74b" duration="00:00:00.0058365" startTime="2026-12-10T07:27:56.5058682+00:00" endTime="2026-12-10T07:27:56.5114911+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2bdd9b45-815e-40c6-9546-de85f25f48f7" />
+    <UnitTestResult executionId="c002bead-671d-483e-8b9a-d6aafb0e0b9b" testId="eb8ac233-f062-11b9-6eb2-6fced22fbc20" testName="ToodedTestid.CheckoutFlowTests.PayAsync_OigeEmail_SaadabKinnituseUheKorra" computerName="05af7fd5d74b" duration="00:00:00.2459762" startTime="2026-12-10T07:27:56.5140108+00:00" endTime="2026-12-10T07:27:56.7653311+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c002bead-671d-483e-8b9a-d6aafb0e0b9b" />
+    <UnitTestResult executionId="31da9b3f-d295-4930-984a-8673f8a2ff30" testId="90f2c985-4823-4e1d-9117-dcd9bd63d41d" testName="ToodedTestid.PromotionEngineTests.soodus" computerName="05af7fd5d74b" duration="00:00:00.0013606" startTime="2026-12-10T07:27:56.5044825+00:00" endTime="2026-12-10T07:27:56.5053224+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="31da9b3f-d295-4930-984a-8673f8a2ff30" />
+    <UnitTestResult executionId="a711ac1f-d624-4947-9715-0ab312b045d0" testId="06c2fa6c-89fc-7a00-b390-6c43121d15fe" testName="ToodedTestid.AndmebaasiTests.SaveChanges_UusToode_SalvestabToote" computerName="05af7fd5d74b" duration="00:00:01.1074565" startTime="2026-12-10T07:27:55.5393037+00:00" endTime="2026-12-10T07:27:56.6522435+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a711ac1f-d624-4947-9715-0ab312b045d0" />
+    <UnitTestResult executionId="65d44782-f99c-4a59-9213-8208cfe11e81" testId="2bc29e31-27b1-9dde-96ce-cfd090f7f33b" testName="ToodedTestid.CheckoutFlowTests.PayAsync_ValeEmail_EiSaadaKirja(email: &quot;pole-aadress&quot;)" computerName="05af7fd5d74b" duration="00:00:00.0046844" startTime="2026-12-10T07:27:56.7949107+00:00" endTime="2026-12-10T07:27:56.7982902+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="65d44782-f99c-4a59-9213-8208cfe11e81" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ToodedTestid.KasutajaTeenusTests.LogiSisse_TundmatuKasutaja_TagastabNull" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="d75e2c17-d7e8-0073-d386-a3d6293a2548">
+      <Execution id="4f629f4b-56c0-4fe9-baeb-8a00610916f2" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.KasutajaTeenusTests" name="LogiSisse_TundmatuKasutaja_TagastabNull" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.AndmebaasiTests.SaveChanges_UusToode_SalvestabToote" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="06c2fa6c-89fc-7a00-b390-6c43121d15fe">
+      <Execution id="a711ac1f-d624-4947-9715-0ab312b045d0" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.AndmebaasiTests" name="SaveChanges_UusToode_SalvestabToote" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.KasutajaTeenusTests.LogiSisse_TuhikudNimeUmber_TagastabKasutaja" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="688ab2e6-4e38-36c9-c713-3d4346fa0528">
+      <Execution id="eb1899b6-f924-4b30-9a26-e7b2f2218080" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.KasutajaTeenusTests" name="LogiSisse_TuhikudNimeUmber_TagastabKasutaja" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.PromotionTests.Validate_LubatudProtsent_EiViskaErindit(protsent: 0)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="aeb4114c-58a4-da98-bc8f-9b880ad36e57">
+      <Execution id="6869b158-528d-4af8-9330-28522c2be36e" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.PromotionTests" name="Validate_LubatudProtsent_EiViskaErindit" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.ParoolTests.Kontrolli_ValeParool_TagastabFalse" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="66c8f0ce-f854-bb31-c7f0-0ca0c06a4e99">
+      <Execution id="69c8f7c4-5cd3-42ea-8883-a83f0f1b769a" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.ParoolTests" name="Kontrolli_ValeParool_TagastabFalse" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.AndmebaasiTests.SaveChanges_OlematuKategooria_ViskabErindi" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="fb3b8288-4ff5-0c49-a0b9-a47deaf54c03">
+      <Execution id="b8fd33ba-09d9-4110-b2fc-a1fb21d42685" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.AndmebaasiTests" name="SaveChanges_OlematuKategooria_ViskabErindi" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CheckoutFlowTests.RetryEmailAsync_ParastSaatmisViga_EiKordaOstu" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="70881fdb-e532-faee-905a-bc825283aeef">
+      <Execution id="ea208e5b-c3a3-447f-a351-613ddc08f1ed" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CheckoutFlowTests" name="RetryEmailAsync_ParastSaatmisViga_EiKordaOstu" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CatalogFilterTests.Matches_Hinnavahemik_KontrollibPiire" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="e90e0220-0c74-8f95-a762-197602c99a0d">
+      <Execution id="3872bd52-37e1-49d9-8630-fc42b8ce028e" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CatalogFilterTests" name="Matches_Hinnavahemik_KontrollibPiire" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.PromotionTests.Validate_LubatudProtsent_EiViskaErindit(protsent: 90)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="ee3c598d-88e2-c76b-406d-910b6b3ac54d">
+      <Execution id="8ea9e20b-b9e5-4279-94a0-6022007a4eb5" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.PromotionTests" name="Validate_LubatudProtsent_EiViskaErindit" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.KasutajaTeenusTests.LogiSisse_OigedAndmed_TagastabKasutaja" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="2a0eff9d-527c-7057-2844-b65dc4c32d56">
+      <Execution id="b7d6388f-d55b-4cdc-98c8-0792c77df16a" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.KasutajaTeenusTests" name="LogiSisse_OigedAndmed_TagastabKasutaja" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.ParoolTests.Hashi_Parool_EiSalvestaAvateksti" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="ead36b72-decf-a7bd-da73-1691bc0a0606">
+      <Execution id="af562af4-83ec-4f99-9e75-77c8e04c16f0" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.ParoolTests" name="Hashi_Parool_EiSalvestaAvateksti" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.AndmebaasiTests.Include_Kategooria_LaebSeotudTooted" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="5b37ee4c-6699-12af-555e-c91094802df9">
+      <Execution id="85090c37-6769-43bd-b61e-8586af46d64d" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.AndmebaasiTests" name="Include_Kategooria_LaebSeotudTooted" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CheckoutFlowTests.PayAsync_ValeEmail_EiSaadaKirja(email: &quot;pole-aadress&quot;)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="2bc29e31-27b1-9dde-96ce-cfd090f7f33b">
+      <Execution id="65d44782-f99c-4a59-9213-8208cfe11e81" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CheckoutFlowTests" name="PayAsync_ValeEmail_EiSaadaKirja" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CheckoutFlowTests.PayAsync_OigeEmail_SaadabKinnituseUheKorra" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="eb8ac233-f062-11b9-6eb2-6fced22fbc20">
+      <Execution id="c002bead-671d-483e-8b9a-d6aafb0e0b9b" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CheckoutFlowTests" name="PayAsync_OigeEmail_SaadabKinnituseUheKorra" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.PromotionEngineTests.soodus" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="90f2c985-4823-4e1d-9117-dcd9bd63d41d">
+      <Execution id="31da9b3f-d295-4930-984a-8673f8a2ff30" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.PromotionEngineTests" name="soodus" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.PromotionTests.Validate_ValeProtsent_ViskabErindi(protsent: 100)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="4357b4a4-8a79-ffd1-8101-8706ed82378d">
+      <Execution id="986ed8b4-52c3-4987-a7e5-568b340d98d6" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.PromotionTests" name="Validate_ValeProtsent_ViskabErindi" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CheckoutFlowTests.PayAsync_ValeEmail_EiSaadaKirja(email: &quot;ostja@&quot;)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="7dba0ece-73fe-c68a-9bc8-34ec6aa79c0f">
+      <Execution id="569e45b4-07fa-46bf-a147-72a31759594d" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CheckoutFlowTests" name="PayAsync_ValeEmail_EiSaadaKirja" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(salvestatud: &quot;%%%:AQID&quot;)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="cb84cf15-da3e-d2a8-87a2-87a1fa1999bb">
+      <Execution id="e114e8d8-92de-489f-bbf4-901204bcb79f" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.ParooliRegressiooniTests" name="Kontrolli_ViganeBase64_TagastabFalse" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.ParoolTests.Kontrolli_OigeParool_TagastabTrue" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="48821d36-6165-44a8-493d-732f22f45f56">
+      <Execution id="d03644cc-78db-4c6d-b4b0-4cd134173afd" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.ParoolTests" name="Kontrolli_OigeParool_TagastabTrue" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CatalogFilterTests.Matches_LaostOtsasToode_SoltubLaoseisuFiltrist" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="846b7a5a-e701-9d31-bec9-08c889f3848c">
+      <Execution id="aabd3b59-7719-4d16-9ffe-f94c9c72f953" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CatalogFilterTests" name="Matches_LaostOtsasToode_SoltubLaoseisuFiltrist" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.OstukorvTests.Add_UusToode_LisabReaOigeKogusega" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="75cabfef-0ef2-152f-96d0-5e97a445c50a">
+      <Execution id="e28e751b-a0a6-4675-b530-58d3ab7402ad" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.OstukorvTests" name="Add_UusToode_LisabReaOigeKogusega" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CatalogFilterTests.Matches_ValitudRtx4070_EiKaasaRtx4070Ti" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="fcf9669d-f232-afa4-b87c-cbf632726401">
+      <Execution id="4f3e47de-ab24-4803-a6dd-b5a0e6f8474b" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CatalogFilterTests" name="Matches_ValitudRtx4070_EiKaasaRtx4070Ti" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(salvestatud: &quot;vigane:räsi&quot;)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="19565e8d-814c-827d-7a43-ec1e29465658">
+      <Execution id="48a88fc6-9705-4984-84bb-1e4a1053e9b6" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.ParooliRegressiooniTests" name="Kontrolli_ViganeBase64_TagastabFalse" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.HinnaRegressiooniTests.Save_SuurLubatudHind_SailitabSendid" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="912b1479-9d90-76f3-beaf-0c36c01d1475">
+      <Execution id="3dbd5b85-662d-4894-9c52-a10493926811" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.HinnaRegressiooniTests" name="Save_SuurLubatudHind_SailitabSendid" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.PromotionTests.Validate_ValeProtsent_ViskabErindi(protsent: -1)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="546a320f-9fb0-91b6-433b-77976765eeb7">
+      <Execution id="2bdd9b45-815e-40c6-9546-de85f25f48f7" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.PromotionTests" name="Validate_ValeProtsent_ViskabErindi" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.PromotionTests.Validate_ValeProtsent_ViskabErindi(protsent: 91)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="b6151f54-7de8-ce30-c257-053c11584861">
+      <Execution id="2f713701-48f3-4cd9-b74f-a3a22b5c8c98" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.PromotionTests" name="Validate_ValeProtsent_ViskabErindi" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.OstukorvTests.Clear_TaidetudKorv_EemaldabKoikTooted" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="4ce364ca-3a27-470e-bb6d-f86c9d1dceb3">
+      <Execution id="83e3e89a-2e5b-4a2a-89d4-2a4ac4104f2b" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.OstukorvTests" name="Clear_TaidetudKorv_EemaldabKoikTooted" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CheckoutFlowTests.PayAsync_ValeEmail_EiSaadaKirja(email: &quot;&quot;)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="d40914a9-6cc4-7aae-50af-ced70c491efe">
+      <Execution id="e08d0a0d-b821-4286-bdb2-6debf5fed1c1" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CheckoutFlowTests" name="PayAsync_ValeEmail_EiSaadaKirja" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.PromotionTests.Validate_LubatudProtsent_EiViskaErindit(protsent: 20)" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="39a261b5-8642-df5e-790a-35c123b3a0bf">
+      <Execution id="88d40d4d-602f-47af-8e73-7519fd923d5e" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.PromotionTests" name="Validate_LubatudProtsent_EiViskaErindit" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.OstukorvTests.Total_UksRida_KorrutabHinnaKogusega" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="b842e998-c41d-1458-fab5-56ea433ffdcd">
+      <Execution id="10e1b920-0ab2-4660-bed7-29577e1a00ff" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.OstukorvTests" name="Total_UksRida_KorrutabHinnaKogusega" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.OstukorvTests.Total_KaksErinevatToodet_LiidabSummad" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="b2326a22-c6c5-0170-8325-9718f8c77bb7">
+      <Execution id="a479e246-fa59-427e-83ed-17718c527aa2" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.OstukorvTests" name="Total_KaksErinevatToodet_LiidabSummad" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CatalogFilterTests.Apply_MituKampaaniat_ValibSuurimaSoodustuse" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="47085caf-a8a1-856a-5e11-62434a89931e">
+      <Execution id="167bfa7a-0ab4-4b82-ba49-effc94361849" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CatalogFilterTests" name="Apply_MituKampaaniat_ValibSuurimaSoodustuse" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.KasutajaTeenusTests.LogiSisse_ValeParool_TagastabNull" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="a6af82e0-8673-3307-b154-e957656ff64b">
+      <Execution id="4d221ed3-8f16-415d-b574-9bfcb36987b2" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.KasutajaTeenusTests" name="LogiSisse_ValeParool_TagastabNull" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.OstukorvTests.Add_SamaToodeKaksKorda_LiidabKogused" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="45c53cb0-20e6-b659-4aef-b7939716144e">
+      <Execution id="20083a2e-f766-4548-98d3-157e2b64dc45" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.OstukorvTests" name="Add_SamaToodeKaksKorda_LiidabKogused" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.CatalogFilterTests.Apply_VordneSoodustus_ValibVaiksemaPositsiooni" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="49145469-afbb-e8cf-3194-915799135239">
+      <Execution id="a739e69f-4725-453c-a667-c93333d6f2ce" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.CatalogFilterTests" name="Apply_VordneSoodustus_ValibVaiksemaPositsiooni" />
+    </UnitTest>
+    <UnitTest name="ToodedTestid.ParoolTests.Hashi_SamaParool_AnnabErinevadRasid" storage="/workspace/shoping67-testing-2026-12-10/tests/shop.portabletests/bin/debug/net10.0/shop.portabletests.dll" id="81dc5653-e5e4-1291-5ac9-42134cf4c04f">
+      <Execution id="496ad8c0-57ed-4b8f-b0d0-feae1797286a" />
+      <TestMethod codeBase="/workspace/shoping67-testing-2026-12-10/Tests/Shop.PortableTests/bin/Debug/net10.0/Shop.PortableTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ToodedTestid.ParoolTests" name="Hashi_SamaParool_AnnabErinevadRasid" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="b2326a22-c6c5-0170-8325-9718f8c77bb7" executionId="a479e246-fa59-427e-83ed-17718c527aa2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="688ab2e6-4e38-36c9-c713-3d4346fa0528" executionId="eb1899b6-f924-4b30-9a26-e7b2f2218080" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="81dc5653-e5e4-1291-5ac9-42134cf4c04f" executionId="496ad8c0-57ed-4b8f-b0d0-feae1797286a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5b37ee4c-6699-12af-555e-c91094802df9" executionId="85090c37-6769-43bd-b61e-8586af46d64d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="70881fdb-e532-faee-905a-bc825283aeef" executionId="ea208e5b-c3a3-447f-a351-613ddc08f1ed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b842e998-c41d-1458-fab5-56ea433ffdcd" executionId="10e1b920-0ab2-4660-bed7-29577e1a00ff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="45c53cb0-20e6-b659-4aef-b7939716144e" executionId="20083a2e-f766-4548-98d3-157e2b64dc45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49145469-afbb-e8cf-3194-915799135239" executionId="a739e69f-4725-453c-a667-c93333d6f2ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aeb4114c-58a4-da98-bc8f-9b880ad36e57" executionId="6869b158-528d-4af8-9330-28522c2be36e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fcf9669d-f232-afa4-b87c-cbf632726401" executionId="4f3e47de-ab24-4803-a6dd-b5a0e6f8474b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="47085caf-a8a1-856a-5e11-62434a89931e" executionId="167bfa7a-0ab4-4b82-ba49-effc94361849" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="66c8f0ce-f854-bb31-c7f0-0ca0c06a4e99" executionId="69c8f7c4-5cd3-42ea-8883-a83f0f1b769a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e90e0220-0c74-8f95-a762-197602c99a0d" executionId="3872bd52-37e1-49d9-8630-fc42b8ce028e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="39a261b5-8642-df5e-790a-35c123b3a0bf" executionId="88d40d4d-602f-47af-8e73-7519fd923d5e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cb84cf15-da3e-d2a8-87a2-87a1fa1999bb" executionId="e114e8d8-92de-489f-bbf4-901204bcb79f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2a0eff9d-527c-7057-2844-b65dc4c32d56" executionId="b7d6388f-d55b-4cdc-98c8-0792c77df16a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7dba0ece-73fe-c68a-9bc8-34ec6aa79c0f" executionId="569e45b4-07fa-46bf-a147-72a31759594d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b6151f54-7de8-ce30-c257-053c11584861" executionId="2f713701-48f3-4cd9-b74f-a3a22b5c8c98" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="19565e8d-814c-827d-7a43-ec1e29465658" executionId="48a88fc6-9705-4984-84bb-1e4a1053e9b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a6af82e0-8673-3307-b154-e957656ff64b" executionId="4d221ed3-8f16-415d-b574-9bfcb36987b2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="912b1479-9d90-76f3-beaf-0c36c01d1475" executionId="3dbd5b85-662d-4894-9c52-a10493926811" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="75cabfef-0ef2-152f-96d0-5e97a445c50a" executionId="e28e751b-a0a6-4675-b530-58d3ab7402ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ead36b72-decf-a7bd-da73-1691bc0a0606" executionId="af562af4-83ec-4f99-9e75-77c8e04c16f0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="48821d36-6165-44a8-493d-732f22f45f56" executionId="d03644cc-78db-4c6d-b4b0-4cd134173afd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d40914a9-6cc4-7aae-50af-ced70c491efe" executionId="e08d0a0d-b821-4286-bdb2-6debf5fed1c1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb3b8288-4ff5-0c49-a0b9-a47deaf54c03" executionId="b8fd33ba-09d9-4110-b2fc-a1fb21d42685" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="846b7a5a-e701-9d31-bec9-08c889f3848c" executionId="aabd3b59-7719-4d16-9ffe-f94c9c72f953" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4ce364ca-3a27-470e-bb6d-f86c9d1dceb3" executionId="83e3e89a-2e5b-4a2a-89d4-2a4ac4104f2b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d75e2c17-d7e8-0073-d386-a3d6293a2548" executionId="4f629f4b-56c0-4fe9-baeb-8a00610916f2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4357b4a4-8a79-ffd1-8101-8706ed82378d" executionId="986ed8b4-52c3-4987-a7e5-568b340d98d6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ee3c598d-88e2-c76b-406d-910b6b3ac54d" executionId="8ea9e20b-b9e5-4279-94a0-6022007a4eb5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="546a320f-9fb0-91b6-433b-77976765eeb7" executionId="2bdd9b45-815e-40c6-9546-de85f25f48f7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eb8ac233-f062-11b9-6eb2-6fced22fbc20" executionId="c002bead-671d-483e-8b9a-d6aafb0e0b9b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="90f2c985-4823-4e1d-9117-dcd9bd63d41d" executionId="31da9b3f-d295-4930-984a-8673f8a2ff30" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="06c2fa6c-89fc-7a00-b390-6c43121d15fe" executionId="a711ac1f-d624-4947-9715-0ab312b045d0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2bc29e31-27b1-9dde-96ce-cfd090f7f33b" executionId="65d44782-f99c-4a59-9213-8208cfe11e81" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="36" executed="36" passed="33" failed="3" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.13)
+[xUnit.net 00:00:00.09]   Discovering: Shop.PortableTests
+[xUnit.net 00:00:00.17]   Discovered:  Shop.PortableTests
+[xUnit.net 00:00:00.20]   Starting:    Shop.PortableTests
+[xUnit.net 00:00:00.25]       System.FormatException : The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+[xUnit.net 00:00:00.25]       Stack Trace:
+[xUnit.net 00:00:00.25]            at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+[xUnit.net 00:00:00.26]            at System.Convert.FromBase64String(String s)
+[xUnit.net 00:00:00.26]         /workspace/shoping67-testing-2026-12-10/Tooded_2/Services/Parool.cs(21,0): at Tooded_2.Parool.Kontrolli(String parool, String salvestatud)
+[xUnit.net 00:00:00.26]         /workspace/shoping67-testing-2026-12-10/ToodedTestid/RegressiooniTests.cs(13,0): at ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(String salvestatud)
+[xUnit.net 00:00:00.26]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+[xUnit.net 00:00:00.26]            at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+[xUnit.net 00:00:00.27]       System.FormatException : The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+[xUnit.net 00:00:00.27]       Stack Trace:
+[xUnit.net 00:00:00.27]            at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+[xUnit.net 00:00:00.27]            at System.Convert.FromBase64String(String s)
+[xUnit.net 00:00:00.27]         /workspace/shoping67-testing-2026-12-10/Tooded_2/Services/Parool.cs(21,0): at Tooded_2.Parool.Kontrolli(String parool, String salvestatud)
+[xUnit.net 00:00:00.27]         /workspace/shoping67-testing-2026-12-10/ToodedTestid/RegressiooniTests.cs(13,0): at ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(String salvestatud)
+[xUnit.net 00:00:00.27]            at InvokeStub_ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(Object, Span`1)
+[xUnit.net 00:00:00.27]            at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+[xUnit.net 00:00:01.47]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:01.47]       Expected: 999999.99
+[xUnit.net 00:00:01.47]       Actual:   1000000
+[xUnit.net 00:00:01.47]       Stack Trace:
+[xUnit.net 00:00:01.47]         /workspace/shoping67-testing-2026-12-10/ToodedTestid/RegressiooniTests.cs(27,0): at ToodedTestid.HinnaRegressiooniTests.Save_SuurLubatudHind_SailitabSendid()
+[xUnit.net 00:00:01.47]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+[xUnit.net 00:00:01.47]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+[xUnit.net 00:00:01.61]   Finished:    Shop.PortableTests
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="05af7fd5d74b" outcome="Error" timestamp="2026-12-10T07:27:55.5635467+00:00">
+        <Text>[xUnit.net 00:00:00.25]     ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(salvestatud: "%%%:AQID") [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="05af7fd5d74b" outcome="Error" timestamp="2026-12-10T07:27:55.5857161+00:00">
+        <Text>[xUnit.net 00:00:00.27]     ToodedTestid.ParooliRegressiooniTests.Kontrolli_ViganeBase64_TagastabFalse(salvestatud: "vigane:räsi") [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="05af7fd5d74b" outcome="Error" timestamp="2026-12-10T07:27:56.7864259+00:00">
+        <Text>[xUnit.net 00:00:01.47]     ToodedTestid.HinnaRegressiooniTests.Save_SuurLubatudHind_SailitabSendid [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

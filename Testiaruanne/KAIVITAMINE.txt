@@ -1,0 +1,38 @@
+SHOPING67 TESTIDE JA ARUANDE KASUTAMINE
+
+Windows / Visual Studio
+1. Ava Tooded_2.slnx ja taasta NuGeti paketid.
+2. Ava Test > Test Explorer ja käivita Run All Tests.
+3. Oodatav tulemus parandatud koodil: 131 läbitud testjuhtumit.
+4. Salvesta uus kuvatõmmis oma Windowsi käivitusest. Kaasas olevad TRX-id on Linuxi arenduskontrolli tõendus, mitte sinu arvuti kuvatõmmis.
+
+Sama käsurealt:
+dotnet test ToodedTestid/ToodedTestid.csproj
+
+Päris vigade kordamine vanal koodil:
+.\Testiaruanne\Naida-EnneParandust.ps1
+Skript vajab git'i ja .NET 10 SDK-d. See loob vana commiti eraldi ajutisse worktree-kausta.
+Vanal koodil oodatakse 33 rohelist ja kolme punast tulemust; praegusel koodil 131 rohelist.
+Praeguseid tööfaile vana koodiga üle ei kirjutata. Tulemused tekivad kausta Testiaruanne/UusKaivitus.
+
+Linuxi abiprojekt (samad testifailid ja tegelikud äriloogika lähtefailid):
+dotnet test Tests/Shop.PortableTests/Shop.PortableTests.csproj
+PDF-testid vajavad Linuxis Liberation Sansi fonte. See ei muuda Windowsi rakenduse Arialit.
+
+Aruanne:
+- Testimisaruanne.html on iseseisvalt brauseris loetav terviklik aruanne.
+- WordPress-sisu.html sisaldab sama aruande sisu ilma dokumendi välise kestata.
+- WordPressis asenda vana sisu tervikuna; ära lisa uut koopiat vana aruande lõppu.
+- Oma Windowsi uut jooksu võib lisada tõendina alles pärast selle tegelikku käivitamist.
+- Algallika TRX-id, CSV ja katvusfail on kaustas Tulemused.
+
+Andmebaasi muudatus:
+Toode.Hind on nüüd decimal, sest senine float kaotas lubatud suure hinna korral sente.
+Kaasas on migratsioon 20261210101524_HindDecimaliks ja uuendatud snapshot.
+Rakendus käivitab migratsioonid tavalisel käivitamisel. Enne olemasoleva pärisbaasi uuendamist kasuta sellest varukoopiat.
+SQL Serveri migratsiooniskripti loomist kontrolliti; selle tegelikku käivitamist LocalDB-s peab kinnitama Windowsis.
+Vanasse float-veergu salvestamisel juba kaotatud täpsust migratsioon ei taasta.
+
+Teadaolevad piirid:
+Uut WinFormsi kasutajaliidese jooksu, LocalDB serverit, päris SMTP kohaletoimetamist ja Windowsi DPAPI-d Linuxis ei käivitatud.
+NuGeti audit andis mõnedele olemasolevatele sõltuvustele turvahoiatusi. Need on aruandes eraldi kirjas.

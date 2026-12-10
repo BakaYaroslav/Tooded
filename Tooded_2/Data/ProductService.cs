@@ -45,7 +45,7 @@ public static class ProductService
 
         product.Kategooria = category;
         product.Toodenimetus = details.Name.Et;
-        product.Hind = (float)price;
+        product.Hind = price;
         product.Kogus = stock;
         product.Pilt = image.Trim();
         database.SaveChanges(); // При добавлении SQL выдаёт Id для связи с характеристиками.

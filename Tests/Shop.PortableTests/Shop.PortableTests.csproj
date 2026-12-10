@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>$(NoWarn);NU1510</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" PrivateAssets="all" />
+    <PackageReference Include="Moq" Version="4.21.0" />
+    <PackageReference Include="coverlet.collector" Version="6.0.4" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.13" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.12" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.0" />
+    <PackageReference Include="PdfSharpCore" Version="1.3.67" />
+    <PackageReference Include="PdfPig" Version="0.1.9" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
+    <PackageReference Include="Azure.Identity" Version="1.21.0" />
+    <PackageReference Include="Microsoft.Identity.Client" Version="4.90.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Käivitame samu testifaile päris äriloogikaga, ilma WinFormsi käivitamata. -->
+    <Compile Include="../../ToodedTestid/**/*.cs" Exclude="../../ToodedTestid/obj/**;../../ToodedTestid/bin/**" Link="Tests/%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="../../Tooded_2/Models/*.cs" Link="Models/%(Filename)%(Extension)" />
+    <Compile Include="../../Tooded_2/Services/*.cs" Link="Services/%(Filename)%(Extension)" />
+    <Compile Include="../../Tooded_2/Data/*.cs" Link="Data/%(Filename)%(Extension)" />
+    <Compile Include="../../Tooded_2/Migrations/*.cs" Link="Migrations/%(Filename)%(Extension)" />
+    <Compile Include="../../Tooded_2/Localization/UiText.cs" Link="UiText.cs" />
+    <Compile Include="../../Tooded_2/Localization/DocumentCulture.cs" Link="DocumentCulture.cs" />
+    <EmbeddedResource Include="../../Tooded_2/Resources/UiText*.resx" Link="Resources/%(Filename)%(Extension)" LogicalName="Tooded_2.Resources.%(Filename).resources" />
+    <None Include="../../Tooded_2/Catalog/**/*" Link="Catalog/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../Tooded_2/Images/Products/*.png" Link="Images/Products/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>
