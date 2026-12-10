@@ -11,7 +11,8 @@ public class Toode
     public int Id { get; set; }
     public string Toodenimetus { get; set; } = "";
     public int Kogus { get; set; }
-    public float Hind { get; set; }
+    [Column(TypeName = "decimal(18,2)")]
+    public decimal Hind { get; set; }
     public int KategooriaId { get; set; }
     public Kategooria Kategooria { get; set; } = null!;
     public string? Pilt { get; set; }

@@ -38,7 +38,7 @@ public class AndmebaasiTests : IDisposable
         var toode = new Toode
         {
             Toodenimetus = "Telefon",
-            Hind = 100f,
+            Hind = 100m,
             Kogus = 5,
             Kategooria = kategooria
         };
@@ -62,7 +62,7 @@ public class AndmebaasiTests : IDisposable
         var toode = new Toode
         {
             Toodenimetus = "Telefon",
-            Hind = 100f,
+            Hind = 100m,
             Kogus = 5,
             KategooriaId = 999
         };
@@ -85,7 +85,7 @@ public class AndmebaasiTests : IDisposable
         db.Toodetabel.Add(new Toode
         {
             Toodenimetus = "Telefon",
-            Hind = 100f,
+            Hind = 100m,
             Kogus = 5,
             Kategooria = kategooria
         });

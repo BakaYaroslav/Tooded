@@ -18,8 +18,11 @@ public static class Parool
         var osad = salvestatud.Split(':');
         if (osad.Length != 2)
             return false;
-        byte[] sool = Convert.FromBase64String(osad[0]);
-        byte[] oodatud = Convert.FromBase64String(osad[1]);
+        Span<byte> sool = stackalloc byte[16];
+        Span<byte> oodatud = stackalloc byte[32];
+        if (!Convert.TryFromBase64String(osad[0], sool, out int soolaPikkus) || soolaPikkus != sool.Length ||
+            !Convert.TryFromBase64String(osad[1], oodatud, out int rasiPikkus) || rasiPikkus != oodatud.Length)
+            return false;
         byte[] hash = Rfc2898DeriveBytes.Pbkdf2(parool, sool, 100_000, HashAlgorithmName.SHA256, 32);
         return CryptographicOperations.FixedTimeEquals(hash, oodatud);
     }

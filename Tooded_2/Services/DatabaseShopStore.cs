@@ -8,6 +8,20 @@ public sealed class DatabaseShopStore : IShopStore
     public bool IsDemoCatalog => false;
 
     private string? catalogStatusKey;
+    private readonly Func<AppDbContext> createContext;
+    private readonly Func<CatalogDownload> loadCatalog;
+
+    public DatabaseShopStore()
+        : this(() => new AppDbContext(), () => TechCatalog.LoadAsync().GetAwaiter().GetResult())
+    {
+    }
+
+    public DatabaseShopStore(Func<AppDbContext> createContext, Func<CatalogDownload> loadCatalog)
+    {
+        this.createContext = createContext;
+        this.loadCatalog = loadCatalog;
+    }
+
     public string CatalogStatus => catalogStatusKey == null ? "shoping67" : UiText.Get(catalogStatusKey);
 
     public IReadOnlyList<ShopProduct> GetProducts()
@@ -15,8 +29,8 @@ public sealed class DatabaseShopStore : IShopStore
         // The storefront runs this method on its catalog worker.
         if (!imported)
         {
-            var catalog = TechCatalog.LoadAsync().GetAwaiter().GetResult();
-            using var db = new AppDbContext();
+            var catalog = loadCatalog();
+            using var db = createContext();
             using var transaction = db.Database.BeginTransaction(System.Data.IsolationLevel.Serializable);
             configuration = ShopSettingsStore.Load(db);
             if (!configuration.Initialized)
@@ -51,7 +65,7 @@ public sealed class DatabaseShopStore : IShopStore
                 var row = new Toode
                 {
                     Toodenimetus = product.Name,
-                    Hind = (float)product.Price,
+                    Hind = product.Price,
                     Kogus = product.Stock,
                     Pilt = product.Image,
                     Kategooria = category
@@ -68,7 +82,7 @@ public sealed class DatabaseShopStore : IShopStore
             catalogStatusKey = catalog.StatusKey;
         }
 
-        using (var db = new AppDbContext())
+        using (var db = createContext())
         {
             configuration = ShopSettingsStore.Load(db);
             return db.Toodetabel.AsNoTracking().Include(t => t.Kategooria).OrderBy(t => t.Id).ToList().Select(Map).Where(p => p.Details.Visible && CatalogRules.IsTechnical(p)).ToArray();
@@ -79,12 +93,12 @@ public sealed class DatabaseShopStore : IShopStore
     private ShopProduct Map(Toode product)
     {
         var details = ShopSettingsStore.Details(configuration, product);
-        return PromotionEngine.Apply(new ShopProduct { Id = product.Id, Name = product.Toodenimetus, Category = details.Category, Price = decimal.Round((decimal)product.Hind, 2, MidpointRounding.AwayFromZero), Stock = Math.Max(0, product.Kogus), Image = product.Pilt, Details = details, Specifications = details.Specs }, configuration.Promotions, DateTimeOffset.UtcNow);
+        return PromotionEngine.Apply(new ShopProduct { Id = product.Id, Name = product.Toodenimetus, Category = details.Category, Price = decimal.Round(product.Hind, 2, MidpointRounding.AwayFromZero), Stock = Math.Max(0, product.Kogus), Image = product.Pilt, Details = details, Specifications = details.Specs }, configuration.Promotions, DateTimeOffset.UtcNow);
     }
 
     public ShopOrder Checkout(IReadOnlyList<CartLine> lines)
     {
-        using var db = new AppDbContext();
+        using var db = createContext();
         using var transaction = db.Database.BeginTransaction(System.Data.IsolationLevel.Serializable);
         configuration = ShopSettingsStore.Load(db);
         var ids = lines.Select(l => l.Product.Id).ToArray();
